@@ -1,0 +1,75 @@
+{
+  "name": "File",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "File name with extension"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL of the uploaded file"
+    },
+    "file_type": {
+      "type": "string",
+      "enum": [
+        "image",
+        "video",
+        "audio",
+        "document",
+        "pdf",
+        "spreadsheet",
+        "text",
+        "archive",
+        "other"
+      ],
+      "description": "Type category of the file"
+    },
+    "mime_type": {
+      "type": "string",
+      "description": "MIME type of the file"
+    },
+    "size": {
+      "type": "number",
+      "description": "File size in bytes"
+    },
+    "folder_id": {
+      "type": "string",
+      "description": "ID of parent folder, null for root"
+    },
+    "is_favorite": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_deleted": {
+      "type": "boolean",
+      "default": false
+    },
+    "deleted_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the file was moved to trash"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags for the file"
+    },
+    "ai_summary": {
+      "type": "string",
+      "description": "AI-generated summary of file content"
+    },
+    "ai_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "AI-generated tags"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

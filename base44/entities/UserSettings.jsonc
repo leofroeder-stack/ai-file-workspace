@@ -1,0 +1,49 @@
+{
+  "name": "UserSettings",
+  "type": "object",
+  "properties": {
+    "view_mode": {
+      "type": "string",
+      "enum": [
+        "grid",
+        "list"
+      ],
+      "default": "grid"
+    },
+    "theme": {
+      "type": "string",
+      "enum": [
+        "light",
+        "dark",
+        "system"
+      ],
+      "default": "light"
+    },
+    "sidebar_width": {
+      "type": "number",
+      "default": 240
+    },
+    "show_preview_panel": {
+      "type": "boolean",
+      "default": true
+    },
+    "sort_by": {
+      "type": "string",
+      "enum": [
+        "name",
+        "date",
+        "size",
+        "type"
+      ],
+      "default": "name"
+    },
+    "sort_order": {
+      "type": "string",
+      "enum": [
+        "asc",
+        "desc"
+      ],
+      "default": "asc"
+    }
+  }
+}

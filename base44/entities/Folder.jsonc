@@ -1,0 +1,37 @@
+{
+  "name": "Folder",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Folder name"
+    },
+    "parent_id": {
+      "type": "string",
+      "description": "Parent folder ID, null for root"
+    },
+    "color": {
+      "type": "string",
+      "description": "Folder accent color"
+    },
+    "is_favorite": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_deleted": {
+      "type": "boolean",
+      "default": false
+    },
+    "deleted_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Custom icon name"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

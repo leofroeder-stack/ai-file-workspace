@@ -1,0 +1,51 @@
+{
+  "name": "ActivityLog",
+  "type": "object",
+  "properties": {
+    "action": {
+      "type": "string",
+      "enum": [
+        "create",
+        "upload",
+        "rename",
+        "move",
+        "copy",
+        "delete",
+        "restore",
+        "permanent_delete",
+        "favorite",
+        "unfavorite",
+        "tag",
+        "ai_organize",
+        "ai_rename",
+        "ai_tag"
+      ],
+      "description": "Type of action"
+    },
+    "target_type": {
+      "type": "string",
+      "enum": [
+        "file",
+        "folder"
+      ],
+      "description": "Whether action was on file or folder"
+    },
+    "target_id": {
+      "type": "string",
+      "description": "ID of the file or folder"
+    },
+    "target_name": {
+      "type": "string",
+      "description": "Name of the file or folder"
+    },
+    "details": {
+      "type": "string",
+      "description": "Additional details about the action"
+    }
+  },
+  "required": [
+    "action",
+    "target_type",
+    "target_name"
+  ]
+}
